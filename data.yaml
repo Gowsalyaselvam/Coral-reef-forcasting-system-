@@ -1,0 +1,13 @@
+train: datasetnew/train/images
+val: datasetnew/test/images
+test: datasetnew/test/images
+
+nc: 4
+names: ['0', '1', '2', '4']
+
+roboflow:
+  workspace: minor-project-lp70h
+  project: coral-reef-detection
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/minor-project-lp70h/coral-reef-detection/dataset/2
